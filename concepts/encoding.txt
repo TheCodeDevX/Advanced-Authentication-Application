@@ -1,0 +1,15 @@
+🔷 What is Hex?
+- Stands for "Hexadecimal" (Base-16)
+- Uses 0–9 and a–f (or A–F)
+- 2 hex digits = 1 byte (8bits)
+- Example: `4a3f9b`
+
+🔶 What is Base64?
+- Uses 26 lowercase letters + 26 uppercase letters + 10 digits + `+` and `/`
+- Total of 64 characters
+- Used to encode binary data as text
+- Example: `aGVsbG8=`
+
+🌐 URL-safe Base64:
+- Replaces `+` with `-` and `/` with `_`
+- Example: `aGVsbG8+` → `aGVsbG8-`

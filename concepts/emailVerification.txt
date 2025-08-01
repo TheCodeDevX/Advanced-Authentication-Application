@@ -1,0 +1,23 @@
+// Basically, we have two cases:
+// The first one — if the user enters the code digit by digit, like filling the first input,
+//  then the second, and so on — no problem here. Now the second case: if the user is like a
+//  sloth and just wants to paste the whole code at once. Here, we get a big problem because 
+// the input fields are too small, and our friend doesn’t understand that.
+// So as developers, we need to handle this case.
+// How do we check if he entered the whole code at once?
+// Of course — we check the length of the value. If it’s more than one digit, then our friend entered
+//  more than a 6-digit code to fool us and try to manipulate the system.
+
+// So we cut his long code and allow only 6 digits to pass using slice(). Then we convert them into an array 
+// using split(), like '123' becomes ["1", "2", "3"].
+// Since we used split(""), the separator is just the empty string between each character.
+
+// Then we loop over the array, and our condition for looping is:
+//  i must be less than 6 — because from 0 to 5, those are 6 characters.
+
+// Then we assign each character from the code to each item in
+//  the array based on their index. For example, the first place in the array gets filled by the first
+//  digit from the code. Makes sense, right?
+// Then finally, we update our state using setCode(code).
+            
+            

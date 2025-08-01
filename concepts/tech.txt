@@ -1,0 +1,9 @@
+
+
+ 
+ SHIFT + ALT + DOWN/UP : DUPLICATE A LINE
+ CTRL + P : quick open file
+ Move Line : ALT + DOWN/UP
+ SELECT ALL : CTRL + SHIFT + L
+ SPLIT THE EDITOR : CTRL + \
+ CLOSE FILE : CTRL + W

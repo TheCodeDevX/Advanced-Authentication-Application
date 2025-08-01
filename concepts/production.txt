@@ -1,0 +1,22 @@
+Combine paths so the backend can find them as static files and serve them easily.
+The combination is crucial because the frontend can’t serve itself anymore in production.
+
+
+ path.resolve: 
+
+  path.resolve("/a", "b", "c") -> output is /a/b/c
+  path.resolve("/a", "/b", "c") -> b is absolute, the resolution starts with /b && /a get ignored -> output is /b/c
+  path.resolve("a", "b", "c") -> cwd/a/b/c | cwd: current working directory
+
+
+   app.get("*", (req, res) => res.sendFile(path.resolve(__dirname, 'fronted', 'dist', 'index.html')))
+
+   res.sendFile : send static files like index.html when someone visit its route.
+   It serves your React app’s main HTML file for any route the backend doesn’t know, enabling client-side routing to work properly.
+
+
+   REGEX : (?!api) must not be api and *. says match anything or nothing
+
+
+   So if I have an endpoint in the frontend that creates a difference between client and backend routes, I can just remove it. First, check if the route starts with ^/api, then target the specific route you want to modify. → Set changeOrigin to true →
+    and rewrite the path by replacing the /api part at the start: rewrite((p) => p.replace(/^\/api/, '')).

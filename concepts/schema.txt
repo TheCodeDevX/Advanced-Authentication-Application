@@ -1,0 +1,17 @@
+// await User.updateOne({_id : user.id}, {
+      //    $unset : {
+      //       verificationToken: "",
+      //       verificationTokenExpiresAt: ""
+      //    },
+      //    $set : {isVerified: true}
+      // })
+
+      // user.set("verificationToken", undefined);
+      // user.set("verificationTokenExpiresAt", undefined)
+
+      // We use strict: false only when we want to modify (add/remove/change) a field that is not defined in the schema.
+      // EXAMPLE : user.set("verificationTokenExpiresAt", undefined, {strict: false})
+
+
+       so we can use any value inside it , it doesn't matter $unset will clean it anyway
+       $unset : { field : "type here whatever u want" } this will remove the entered field.

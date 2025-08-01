@@ -1,0 +1,25 @@
+
+
+ // unsubscribe route
+ get the id and update the status of the user's email to unsubscribed, the default is subscribed and there's also 
+ // subcribe route
+ => you can send emails to the subscribed users. const users  = await User.find({status: "subscribed"}) :
+  loop through this later users.forEach(user => {
+    ...
+  })
+  | or you can | 
+ use for(const user of users) this better if your function is async
+
+ also use JWT to make this route protected by extracting the user's _id to verify that it matches the authenticated user.
+
+ Loop Type	        Async Friendly	Executes Sequentially	Executes in Parallel	          When to Use
+
+
+.forEach()	            ❌ No	       ❌ No	              ✅ Yes (but uncontrolled)     	  Avoid for async logic — doesn’t await
+
+for...of	            ✅ Yes	       ✅ Yes	          ❌ No	When you need control     rate-limited API calls
+
+Promise.all() + .map()	✅ Yes	       ❌ No	              ✅ Yes (all at once)	          When speed is priority and it's
+                                                                                              safe to run all tasks in parallel
+
+ => you've been unsubscribed from future emails.
